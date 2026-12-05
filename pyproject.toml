@@ -1,0 +1,9 @@
+[project]
+name = "causaltwin"
+version = "1.0.0"
+description = "Temporal Structural Causal Digital Twin & Minimal Intervention AI"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

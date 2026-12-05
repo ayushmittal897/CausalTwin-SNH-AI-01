@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Raw large downloads (reproducibly fetched via scripts/download_real_dataset.py)
+data/raw/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Private / Local Submission Info (keep private contact/registration details local)
+SUBMISSION/SUBMISSION_ANSWERS.md
+SUBMISSION/FINAL_SUBMISSION_CHECKLIST.md
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
