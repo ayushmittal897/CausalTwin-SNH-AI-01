@@ -52,8 +52,8 @@ Multivariate Time-Series + Events
 
 ### 1. Clone & Install
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
-cd SNH
+git clone https://github.com/ayushmittal897/CausalTwin-SNH-AI-01.git
+cd CausalTwin-SNH-AI-01
 
 python -m venv .venv
 # Windows:
